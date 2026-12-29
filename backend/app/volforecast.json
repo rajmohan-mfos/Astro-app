@@ -1,32 +1,32 @@
 {
   "band_label": "typical",
-  "generated_at": "2026-12-28T15:30:02+05:30",
+  "generated_at": "2026-12-29T15:17:00+05:30",
   "history_bars": 63,
   "intervals": {
     "0.80": {
-      "half_width_pct": 0.824,
-      "half_width_points": 209,
-      "high": 25560.8,
-      "low": 25143.2,
+      "half_width_pct": 0.879,
+      "half_width_points": 221,
+      "high": 25389.8,
+      "low": 24947.4,
       "realised_coverage": 82.06500956022944
     },
     "0.90": {
-      "half_width_pct": 1.087,
-      "half_width_points": 275,
-      "high": 25627.5,
-      "low": 25076.5,
+      "half_width_pct": 1.16,
+      "half_width_points": 292,
+      "high": 25460.5,
+      "low": 24876.7,
       "realised_coverage": 91.31931166347992
     },
     "0.95": {
-      "half_width_pct": 1.341,
-      "half_width_points": 340,
-      "high": 25692.0,
-      "low": 25012.0,
+      "half_width_pct": 1.431,
+      "half_width_points": 360,
+      "high": 25528.9,
+      "low": 24808.3,
       "realised_coverage": 95.44933078393882
     }
   },
-  "last_bar": "2026-12-28",
+  "last_bar": "2026-12-29",
   "oos_accuracy": 60.3,
-  "p_wide": 0.4664,
-  "reference_close": 25352.0
+  "p_wide": 0.4794,
+  "reference_close": 25168.599609375
 }
